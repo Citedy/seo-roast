@@ -1,11 +1,19 @@
 {
   "name": "seo-roast",
-  "version": "1.0.0",
-  "description": "Get your website SEO roasted by Elon Musk, Trump, Hemingway, Dostoevsky and 9 other legendary personas",
+  "version": "1.0.1",
+  "description": "Get your website SEO roasted by 26 legendary personas — Elon Musk, Trump, Hemingway, Dostoevsky, MrBeast, Taylor Swift & more",
   "bin": {
-    "seo-roast": "./bin/cli.js"
+    "seo-roast": "bin/cli.js"
   },
-  "keywords": ["seo", "roast", "audit", "cli", "fun", "personas", "marketing"],
+  "keywords": [
+    "seo",
+    "roast",
+    "audit",
+    "cli",
+    "fun",
+    "personas",
+    "marketing"
+  ],
   "author": {
     "name": "Citedy",
     "email": "hello@citedy.com",
@@ -14,11 +22,16 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Citedy/seo-roast"
+    "url": "git+https://github.com/Citedy/seo-roast.git"
   },
   "homepage": "https://github.com/Citedy/seo-roast",
   "engines": {
     "node": ">=18"
   },
-  "files": ["bin", "lib", "README.md", "LICENSE"]
+  "files": [
+    "bin",
+    "lib",
+    "README.md",
+    "LICENSE"
+  ]
 }
